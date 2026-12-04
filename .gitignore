@@ -155,3 +155,12 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Data besar (dibagikan lewat Drive)
+data/raw/
+*.laz
+*.las
+*.ecw
+*.tif
+*.psx
+*.files/
